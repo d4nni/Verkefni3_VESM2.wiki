@@ -5,4 +5,4 @@
 * iv. LCD 1602 getur birt 32 stafi í einu, 16 í efri línu og 16 í neðri. Model númerið segir þetta meðal annars, 16 og 02 eða 16 x 2.
 * v. Ástæðan fyrir því af hverju maður þarf að nota nokkra pinna á sama tíma til þess að stýra LCD 1602 er sú að þeir eru að senda gögnin sem skjárinn tekur við og býr til myndir úr þeim.
 * [Myndband af verklegum hluta]()
-* [Kóði]()
+* [Kóði](https://github.com/d4nni/Verkefni3_VESM2/blob/master/LCD_Virkni.ino)
