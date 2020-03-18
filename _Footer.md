@@ -1,0 +1,1 @@
+Daníel Þór Ingólfsson - Tölvubraut - Tækniskólinn 2020
