@@ -1,4 +1,5 @@
-# Verkefni 3.1
+# Verkefni 3 svör við spurningum og fleira
+## Verkefni 3.1
 * i. Helsti munurinn á Graphical og Character LCD er að Character hefur hvern og einn einasta pixel grid á meðan Graphical er bara með einn grid af pixlum, þeir eiga líka til að vera stærri heldur en character skjáirnir og dýrari.
 * ii. RS pinninn leyfir microcontroller-inum að segja LCD hvort hann vilji sýna data sem kemur frá data pinnunum, skrifað í ASCII bókstöfum, eða ef það er command byte, eins og "change position of the cursor".
 * iii. Ef að RW pinninn er ekki settur í ground fer ekkert í LCD skjáinn og sömuleiðis er ekkert hægt að lesa frá honum vegna þess að hann þarf að tengjast til að sýna einhverja mynd eða lesa eitthvað, sama hvort maður þurfi að nota pinnann eða ekki.
