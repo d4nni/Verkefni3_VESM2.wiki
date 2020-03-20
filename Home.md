@@ -10,3 +10,7 @@
 * [Kóði](https://github.com/d4nni/Verkefni3_VESM2/blob/master/LCD_Virkni.ino)
 
 ## Verkefni 3.2
+1.
+* i. Stepper motor er þannig ólíkur hefðbundnum DC motor að hann eru góður til að fá nákvæma stöðu og er oftast kassalaga á meðan DC er oftast í formi sívalnings.
+* ii. Servo motor er þannig ólíkur hefðbundnum DC motor að hann er fær um að færast á nákvæmari stöðu en DC motorinn, en þó eru einhverjir servos sem hafa ekki þann eiginleika. Servo motorinn sömuleiðis eins og stepper motorinn er oftast kassalaga.
+* iii. Til þess að stjórn hvaða átt DC motor snýst þarf maður að breyta tengingum á gnd og volts, s.s. ef maður er með mótor tengdan gnd í gnd og volt í volt þarf maður að tengja nákvæmlega öfugt til að fá hann til að snúast í hina áttina þ.e.a.s. gnd í volt í volt í gnd. 
