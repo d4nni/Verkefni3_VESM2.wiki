@@ -16,3 +16,6 @@
 * iii. Til þess að stjórn hvaða átt DC motor snýst þarf maður að breyta tengingum á gnd og volts, s.s. ef maður er með mótor tengdan gnd í gnd og volt í volt þarf maður að tengja nákvæmlega öfugt til að fá hann til að snúast í hina áttina þ.e.a.s. gnd í volt í volt í gnd. 
 * iv. Transistor er hannaður til þess að magna upp strauminn og eru þeir allir mismunandi þegar kemur að hvað þeir geta mikið.
 * v. NPN transistor leyfir rafmagni að að flæða þegar straumur er settur í gegnum hann á meðan PNP gerir nákvæmlega öfugt, s.s stoppar rafmagnið þegar hann er tengdur.
+* [TinkerCad Tengill]()
+### 3. svör
+* i.
