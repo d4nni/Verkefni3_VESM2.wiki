@@ -23,4 +23,5 @@
 * ii. Transistor er notaður til að hafa stjórn á öllum straumnum sem kemur frá dc motornum, viðnámið deyfir straum sem flæðir inn í transistorinn og díóðan verndar arduino-inn eða transistorinn þegar rafmagnið er tekið af motornum.
 ### Myndband og ljósmynd
 * [Ljósmynd]()
+* [Kóði]()
 * Verklegi hlutinn virkaði ekki af einhverjum ástæðum, svo það er ekkert myndband, bara ljósmynd
