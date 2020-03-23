@@ -22,5 +22,5 @@
 * i. Maður þarf að nota pwm pinna til að stjórna dc motor vegna þess að hann les skipanir í gegnum pulse width modulation og þess vegna notar maður pinna sem getur sent frá sér slíkt merki.
 * ii. Transistor er notaður til að hafa stjórn á öllum straumnum sem kemur frá dc motornum, viðnámið deyfir straum sem flæðir inn í transistorinn og díóðan verndar arduino-inn eða transistorinn þegar rafmagnið er tekið af motornum.
 ### Myndband og ljósmynd
-* [Myndband]()
 * [Ljósmynd]()
+* Verklegi hlutinn virkaði ekki af einhverjum ástæðum, svo það er ekkert myndband, bara ljósmynd
