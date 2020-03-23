@@ -18,4 +18,5 @@
 * v. NPN transistor leyfir rafmagni að að flæða þegar straumur er settur í gegnum hann á meðan PNP gerir nákvæmlega öfugt, s.s stoppar rafmagnið þegar hann er tengdur.
 * [TinkerCad Tengill]()
 ### 3. svör
-* i.
+* i. Maður þarf að nota pwm pinna til að stjórna dc motor vegna þess að hann les skipanir í gegnum pulse width modulation og þess vegna notar maður pinna sem getur sent frá sér slíkt merki.
+* ii. Transistor er notaður til að hafa stjórn á öllum straumnum sem kemur frá dc motornum, viðnámið deyfir straum sem flæðir inn í transistorinn og díóðan verndar arduino-inn eða transistorinn þegar rafmagnið er tekið af motornum.
