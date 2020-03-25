@@ -25,3 +25,6 @@
  ![](https://github.com/d4nni/Verkefni3_VESM2/blob/master/20200323_125939%5B1%5D.jpg)
 * [Kóði](https://github.com/d4nni/Verkefni3_VESM2/blob/master/Lesson13_codeDcMotor.ino)
 * Verklegi hlutinn virkaði ekki af einhverjum ástæðum, svo það er ekkert myndband, bara ljósmynd
+
+## Verkefni 3.3
+* [Tinkercad tengill](https://www.tinkercad.com/things/jDlvgwCB3Zl-verkefni-3-33-vesm2/editel)
