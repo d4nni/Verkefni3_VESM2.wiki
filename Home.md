@@ -30,7 +30,7 @@
 ### Tinkercad
 * [Tinkercad tengill](https://www.tinkercad.com/things/jDlvgwCB3Zl-verkefni-3-33-vesm2/editel)
 ### Ljósmynd
-* [Ljósmynd]()
+![](https://github.com/d4nni/Verkefni3_VESM2/blob/master/20200326_175325%5B1%5D.jpg)
 * Sama sagan með mótorinn, hann vildi ekki fara í gang og ég reyndi allt sem gat verið að. Ég geri fastlega ráð fyrir því að það sé einhver galli í honum, en ég vona að það reynist ekki rétt.
 ### 2. svör
 * i. 
