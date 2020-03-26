@@ -29,6 +29,15 @@
 ## Verkefni 3.3
 ### Tinkercad
 * [Tinkercad tengill](https://www.tinkercad.com/things/jDlvgwCB3Zl-verkefni-3-33-vesm2/editel)
-### Myndband og ljósmynd
-* [Myndband]()
+### Ljósmynd
 * [Ljósmynd]()
+* Sama sagan með mótorinn, hann vildi ekki fara í gang og ég reyndi allt sem gat verið að. Ég geri fastlega ráð fyrir því að það sé einhver galli í honum, en ég vona að það reynist ekki rétt.
+### 2. svör
+* i. 
+* ii. 
+* iii.
+* iv. 
+### 3. svör
+* i. 
+* ii.
+* iii.
