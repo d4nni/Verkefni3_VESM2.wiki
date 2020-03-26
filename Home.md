@@ -33,11 +33,11 @@
 ![](https://github.com/d4nni/Verkefni3_VESM2/blob/master/20200326_175325%5B1%5D.jpg)
 * Sama sagan með mótorinn, hann vildi ekki fara í gang og ég reyndi allt sem gat verið að. Ég geri fastlega ráð fyrir því að það sé einhver galli í honum, en ég vona að það reynist ekki rétt.
 ### 2. svör
-* i. 
-* ii. 
-* iii.
-* iv. 
+* i. Með L293D driver er hægt að keyra 2 mótora á sama tíma og hjálpar hann einmitt til við að keyra dc mótora.
+* ii. Helsti munurinn á L293D og L293 er sá að L293D er með innbyggða díóðu og að áframhaldandi straumur í L293 Outputs er 1 Amper á meðan í L293D Outputs er hann 600 mA
+* iii. Kóða búturinn er lesinn þannig að enable pin eða pinni 1 H-Bridge startar ferlinu að mótorinn spinnist og er hann þá á þeim hraða sem speed gefur upp. Síðan eru in1 og in2 pinnarnir stilltir eftir hvaða átt mótorinn á að snúast og þeir verða alltaf að vera öfugt stilltir við hvorn annan til að þess að láta hann snúast.
+* iv. +V pinnarnir tveir eru þannig hannaðir að pinni 8 sendir rafmagn á mótorana og pinni 16 útvegar rafmagn fyrir chip rökfræðina.
 ### 3. svör
-* i. 
-* ii.
-* iii.
+* i. Brushed Dc motorar væru notaðir í t.d. þráðlausum borum og jafnvel lestum og bílum. Þessir mótorar eru fínir í það vegna þess að þeir geta verið bæði litlir og stórir og eru þeir skilvirkir og léttleiknir.
+* ii. Brushless Dc motorar væru notaðir í t.d. drif og viftur vegna þess að þeir eru mjög hljóðlátir og þægilegir, en ekki eins og brushed motorarnir, sem búa þá til meiri hávaða og eru vélrænni en brushless motorar.
+* iii. Stepper motorar eru oft notaðir í prentara eða klukkur vegna þess hversu nákvæmir þeir eru í hreyfingu.
