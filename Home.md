@@ -41,3 +41,4 @@
 * i. Brushed Dc motorar væru notaðir í t.d. þráðlausum borum og jafnvel lestum og bílum. Þessir mótorar eru fínir í það vegna þess að þeir geta verið bæði litlir og stórir og eru þeir skilvirkir og léttleiknir.
 * ii. Brushless Dc motorar væru notaðir í t.d. drif og viftur vegna þess að þeir eru mjög hljóðlátir og þægilegir, en ekki eins og brushed motorarnir, sem búa þá til meiri hávaða og eru vélrænni en brushless motorar.
 * iii. Stepper motorar eru oft notaðir í prentara eða klukkur vegna þess hversu nákvæmir þeir eru í hreyfingu.
+* [Kóði](https://github.com/d4nni/Verkefni3_VESM2/blob/master/Lesson15_codeDcMotor.ino)
