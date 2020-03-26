@@ -27,4 +27,8 @@
 * Verklegi hlutinn virkaði ekki af einhverjum ástæðum, svo það er ekkert myndband, bara ljósmynd
 
 ## Verkefni 3.3
+### Tinkercad
 * [Tinkercad tengill](https://www.tinkercad.com/things/jDlvgwCB3Zl-verkefni-3-33-vesm2/editel)
+### Myndband og ljósmynd
+* [Myndband]()
+* [Ljósmynd]()
